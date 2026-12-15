@@ -1,1 +1,8 @@
-{"name": "green-house-slz", "version": "1.0.0", "private": true, "scripts": {"build": "node build.mjs"}}
+{
+  "name": "italiano-com-nativo",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "node build.mjs"
+  }
+}
