@@ -1,1 +1,3 @@
-import {access} from 'node:fs/promises'; await access('dist/index.html'); console.log('Static site ready');
+import { mkdir, copyFile } from 'node:fs/promises';
+await mkdir('dist', { recursive: true });
+await copyFile('index.html', 'dist/index.html');
